@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "username": "student1",
+    "password": "123456","role": "student"
+  },
+  {
+    "id": 2,
+    "username": "student2",
+    "password": "123456","role": "student"
+  },
+  {
+    "id": 3,
+    "username": "student3",
+    "password": "123456","role": "student"
+  },
+  {
+    "id": 4,
+    "username": "student4",
+    "password": "123456","role": "student"
+  },
+  {
+    "id": 5,
+    "username": "student5",
+    "password": "123456","role": "student"
+  },
+  {
+    "id": 6,
+    "username": "123",
+    "password": "123",
+    "displayName": "123",
+    "role": "student"
+  },
+  {
+    "id": 7,
+    "username": "1234",
+    "password": "1234",
+    "displayName": "trangiabao",
+    "role": "student"
+  }
+]

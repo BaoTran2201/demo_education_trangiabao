@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Starter Pack", "sessions": 5, "price": 100 },
+  { "id": 2, "name": "Pro Pack", "sessions": 20, "price": 350 },
+  { "id": 3, "name": "Advanced Pack", "sessions": 50, "price": 600 },
+  { "id": 4, "name": "Elite Pack", "sessions": 100, "price": 1000 }
+]

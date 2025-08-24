@@ -1,0 +1,25 @@
+
+import authReducer from "./authReducer";
+import userReducer from "./userReducer";
+import { combineReducers } from "redux";
+import storage from "redux-persist/lib/storage";
+import autoMergeLevel12 from "redux-persist/lib/stateReconciler/autoMergeLevel2";
+import { persistReducer } from "redux-persist";
+
+const commonConfig ={
+    storage,
+    stateReconciler: autoMergeLevel12,
+} 
+
+const authConfig ={
+    ...commonConfig,
+    key: "auth",
+    whitelist: ["isLoggedIn", "token"]
+}
+
+const rootReducer = combineReducers({
+    auth: persistReducer(authConfig, authReducer),
+    user: userReducer
+});
+
+export default rootReducer;

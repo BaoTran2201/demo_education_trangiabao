@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "specialty": "IELTS",
+    "headline": "IELTS Expert with 10 years experience",
+    "pricePerHour": 25,
+    "bio": "Alice has helped hundreds of students achieve their IELTS goals. She specializes in speaking and writing.",
+    "introVideo": "https://www.w3schools.com/html/mov_bbb.mp4"
+  },
+  {
+    "id": 2,
+    "name": "Bob",
+    "specialty": "Business English",
+    "headline": "Business English for Professionals",
+    "pricePerHour": 30,
+    "bio": "Bob has worked with international companies and teaches practical business English skills.",
+    "introVideo": ""
+  },
+  {
+    "id": 3,
+    "name": "Charlie",
+    "specialty": "Mathematics",
+    "headline": "Math made easy!",
+    "pricePerHour": 20,
+    "bio": "Charlie makes math fun and accessible for all levels.",
+    "introVideo": ""
+  },
+  {
+    "id": 4,
+    "name": "David",
+    "specialty": "Physics",
+    "headline": "Physics for curious minds",
+    "pricePerHour": 22,
+    "bio": "David brings real-world examples to every physics lesson.",
+    "introVideo": ""
+  },
+  {
+    "id": 5,
+    "name": "Eve",
+    "specialty": "Chemistry",
+    "headline": "Chemistry with experiments",
+    "pricePerHour": 24,
+    "bio": "Eve loves to show chemistry in action with simple experiments.",
+    "introVideo": ""
+  }
+]
